@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:layoutDirection="rtl"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_header"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/ivBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:contentDescription="@string/back"
+            android:padding="8dp"
+            android:src="@drawable/ic_back"
+            android:tint="@color/white" />
+
+        <TextView
+            style="@style/App.HeaderTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/add_apt_title"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <EditText
+                android:id="@+id/etTitle"
+                style="@style/App.Input"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="@string/apt_title_hint"
+                android:inputType="text"
+                android:maxLines="1" />
+
+            <TextView
+                style="@style/App.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/university_label" />
+
+            <Spinner
+                android:id="@+id/spUniversity"
+                style="@style/App.Spinner"
+                android:layout_width="match_parent"
+                android:layout_height="52dp" />
+
+            <EditText
+                android:id="@+id/etPrice"
+                style="@style/App.Input"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="@string/price_hint"
+                android:inputType="number"
+                android:maxLines="1" />
+
+            <EditText
+                android:id="@+id/etLandlordPhone"
+                style="@style/App.Input"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="@string/landlord_phone_hint"
+                android:inputType="phone"
+                android:maxLines="1" />
+
+            <EditText
+                android:id="@+id/etBeds"
+                style="@style/App.Input"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="@string/beds_hint"
+                android:inputType="number"
+                android:maxLines="1" />
+
+            <TextView
+                style="@style/App.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/amenities_label" />
+
+            <CheckBox
+                android:id="@+id/cbWifi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/wifi" />
+
+            <CheckBox
+                android:id="@+id/cbAc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/ac" />
+
+            <CheckBox
+                android:id="@+id/cbWasher"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/washer" />
+
+            <CheckBox
+                android:id="@+id/cbAvailable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:checked="true"
+                android:text="@string/is_available_cb" />
+
+            <EditText
+                android:id="@+id/etDescription"
+                style="@style/App.Input"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:gravity="top|start"
+                android:hint="@string/desc_hint"
+                android:inputType="textMultiLine"
+                android:paddingTop="12dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPickImages"
+                style="@style/Widget.App.ButtonOutlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/pick_images" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/llImages"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+            </HorizontalScrollView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/images_hint"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave"
+                style="@style/Widget.App.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/save_apartment" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ExpatHousing - سكن للمغتربين</string>
+    <string name="app_title">ExpatHousing</string>
+    <string name="app_tagline">اعثر على سكنك الجامعي وتواصل مباشرة مع المؤجر</string>
+
+    <string name="username">اسم المستخدم</string>
+    <string name="password">كلمة المرور</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="create_account">إنشاء حساب جديد</string>
+    <string name="demo_hint">حساب تجريبي: student / 123456</string>
+    <string name="welcome">مرحباً،</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="phone">رقم الهاتف</string>
+    <string name="university_label">الجامعة / المحافظة</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="register">إنشاء الحساب</string>
+    <string name="register_title">حساب جديد</string>
+    <string name="back_to_login">لدي حساب بالفعل</string>
+
+    <string name="filter_all">الكل</string>
+    <string name="available">متاحة</string>
+    <string name="unavailable">غير متاحة</string>
+    <string name="all_universities">كل الجامعات والمحافظات</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_add">إضافة شقة</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="empty_apartments">لا توجد وحدات سكنية مطابقة</string>
+    <string name="empty_favorites">لم تضف أي شقة إلى المفضلة بعد</string>
+    <string name="favorites_title">المفضلة</string>
+    <string name="price_format">%1$d ج.م / شهر</string>
+    <string name="no_rating">بدون تقييم</string>
+    <string name="rating_format">%1$s %2$.1f (%3$d)</string>
+
+    <string name="details_amenities">المرافق</string>
+    <string name="details_description">الوصف</string>
+    <string name="wifi">واي فاي</string>
+    <string name="ac">تكييف</string>
+    <string name="washer">غسالة</string>
+    <string name="beds_format">🛏 عدد السراير: %1$d</string>
+    <string name="contact_whatsapp">تواصل عبر واتساب</string>
+    <string name="contact_call">اتصال هاتفي مباشر</string>
+    <string name="wa_message">مرحباً، أنا مهتم بالشقة: %1$s</string>
+    <string name="reviews_title">التقييمات والمراجعات</string>
+    <string name="no_reviews">لا توجد تقييمات بعد، كن أول من يقيّم</string>
+    <string name="add_review">أضف تقييمك</string>
+    <string name="review_hint">اكتب تعليقك هنا</string>
+    <string name="submit_review">إرسال التقييم</string>
+    <string name="image_counter">%1$d / %2$d</string>
+    <string name="back">رجوع</string>
+
+    <string name="add_apt_title">إضافة شقة جديدة</string>
+    <string name="apt_title_hint">عنوان الإعلان (مثال: شقة بالقرب من الكلية)</string>
+    <string name="price_hint">السعر الشهري (ج.م)</string>
+    <string name="landlord_phone_hint">رقم هاتف المؤجر</string>
+    <string name="beds_hint">عدد السراير</string>
+    <string name="desc_hint">وصف الشقة والمرافق</string>
+    <string name="pick_images">اختيار صور من الاستوديو</string>
+    <string name="images_hint">اضغط على الصورة لحذفها (حتى 6 صور)</string>
+    <string name="save_apartment">نشر الإعلان</string>
+    <string name="is_available_cb">متاحة حالياً</string>
+    <string name="amenities_label">المرافق المتوفرة</string>
+    <string name="delete_image_title">حذف الصورة؟</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="profile_title">حسابي</string>
+    <string name="change_photo">تغيير الصورة</string>
+    <string name="new_password_hint">كلمة مرور جديدة (اختياري)</string>
+    <string name="save_changes">حفظ التعديلات</string>
+    <string name="switch_account">تبديل الحساب</string>
+    <string name="switch_title">اختر الحساب</string>
+    <string name="logout">تسجيل الخروج</string>
+
+    <string name="dialog_register_title">يلزم إنشاء حساب</string>
+    <string name="dialog_register_msg">لم يتم العثور على حسابك على هذا الجهاز. أنشئ حساباً أولاً للمتابعة.</string>
+
+    <string name="err_username_empty">أدخل اسم المستخدم</string>
+    <string name="err_password_empty">أدخل كلمة المرور</string>
+    <string name="err_invalid_credentials">اسم المستخدم أو كلمة المرور غير صحيحة</string>
+    <string name="err_name_empty">أدخل الاسم الكامل</string>
+    <string name="err_username_short">اسم المستخدم 3 أحرف على الأقل وبدون مسافات</string>
+    <string name="err_phone_invalid">أدخل رقم هاتف مصري صحيح (11 رقماً)</string>
+    <string name="err_password_short">كلمة المرور 6 أحرف على الأقل</string>
+    <string name="err_password_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="err_username_taken">اسم المستخدم مستخدم بالفعل</string>
+    <string name="err_title_empty">أدخل عنوان الإعلان</string>
+    <string name="err_price_invalid">أدخل سعراً صحيحاً</string>
+    <string name="err_beds_invalid">أدخل عدد سراير صحيحاً</string>
+    <string name="err_rating_empty">اختر عدد النجوم أولاً</string>
+    <string name="err_comment_empty">اكتب تعليقاً</string>
+    <string name="err_generic">حدث خطأ، حاول مرة أخرى</string>
+    <string name="err_no_app">لا يوجد تطبيق مناسب على الجهاز</string>
+
+    <string name="msg_saved">تم حفظ التعديلات</string>
+    <string name="msg_apt_added">تم نشر الإعلان بنجاح</string>
+    <string name="msg_review_added">تم إرسال تقييمك</string>
+    <string name="msg_max_images">الحد الأقصى 6 صور</string>
+
+    <string name="notif_channel_name">إعلانات الشقق الجديدة</string>
+    <string name="notif_title">شقة جديدة متاحة قرب جامعتك</string>
+    <string name="notif_text">%1$s - %2$d ج.م / شهر</string>
+
+    <string-array name="universities">
+        <item>جامعة الإسكندرية</item>
+        <item>جامعة عين شمس</item>
+        <item>جامعة كفر الشيخ</item>
+        <item>جامعة أسيوط</item>
+        <item>جامعة المنصورة</item>
+        <item>جامعة الزقازيق</item>
+    </string-array>
+</resources>
